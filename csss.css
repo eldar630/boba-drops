@@ -1,0 +1,12 @@
+body {
+    background-color: #E4D9C3;
+}
+.hero {
+    border-style:solid ;
+    border-width: 2px;
+    border-radius: 15px;
+    border-color:#582817;
+    background-color: burlywood;
+    text-indent: 2em;
+    font: 18px/1 "Inter", sans-serif;
+}
