@@ -1,0 +1,70 @@
+html{
+    background-color: black;
+    min-height: 100vh;
+}
+h1{
+    font: 90px/1 "Comic Sans MS", "Comic Sans";
+    -webkit-text-fill-color: rgb(255, 255, 255);
+}
+p{
+    font: 40px/1 "Comic Sans MS", "Comic Sans";
+    text-indent: 4em;
+    -webkit-text-fill-color: rgb(255, 255, 255);
+    margin-top:-50px;
+}
+.title{
+    text-align: center;
+    text-indent: 2em;
+    display: inline-block;
+    transition: transform 0.5s cubic-bezier(0.5, 1.5, 0.875, 1);
+    transform-origin: center;
+    -webkit-text-fill-color: rgb(255, 255, 255);
+}
+.title:hover{
+    transform: scale(1.2);
+}
+.pic{
+    display: block;
+    margin-left: 5em;;
+    width: 350px;
+}
+h4{
+    border: solid;
+    padding: 30px 10px;
+    border-width: 5px;
+    border-color: white; 
+    text-indent: 0;
+    margin-left: 2em;
+    width: max-content;
+    font: 40px/1 "Comic Sans MS", "Comic Sans";
+    -webkit-text-fill-color: rgb(255, 255, 255);
+}
+div{
+    margin-top:3em;
+    text-indent: 2em;
+    font: 40px/1 "Comic Sans MS", "Comic Sans";
+    -webkit-text-fill-color: rgb(255, 255, 255);
+}
+.ch{
+    text-indent: 0;
+    border: solid;
+    padding: 30px 10px;
+    border-width: 5px;
+    border-color: white;
+    -webkit-text-fill-color: rgb(255, 255, 255);
+    -webkit-text-stroke: 0px;
+    position: relative;
+    margin-left: 460px;
+    margin-top:-200px;
+    width: max-content;
+    z-index: 2;
+}
+h5{
+    text-indent: 4em;
+    font: 20px/1 "Comic Sans MS", "Comic Sans";
+    -webkit-text-fill-color: rgb(255, 255, 255);
+}
+.subtitle{
+    text-align:center;
+    margin-right: 3em;
+}
